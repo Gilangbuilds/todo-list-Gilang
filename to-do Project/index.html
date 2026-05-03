@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Harian</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <!-- Header: Profil & Tanggal -->
+        <div class="header">
+            <div class="profile">
+                <span class="avatar">👤</span>
+                <div>
+                    <h2>Moch. Gilang Apriliansah</h2>
+                    <p>Full Stack Developer</p>
+                </div>
+            </div>
+            <div class="tanggal" id="tanggalHariIni">Memuat...</div>
+        </div>
+
+        <!-- Form Tambah Tugas -->
+        <div class="form-tambah">
+            <textarea id="inputTugas" placeholder="Tulis tugas baru..."></textarea>
+            <div class="baris">
+                <select id="pilihPrioritas">
+                    <option value="low">🟢 Low</option>
+                    <option value="medium" selected>🟡 Medium</option>
+                    <option value="high">🔴 High</option>
+                </select>
+                <button id="btnTambah">➕ Tambah</button>
+            </div>
+        </div>
+
+        <!-- Daftar To-Do -->
+        <h3>📋 To-Do</h3>
+        <div id="daftarTodo"></div>
+
+        <!-- Daftar Done -->
+        <h3>✅ Selesai</h3>
+        <div id="daftarDone"></div>
+
+        <!-- Hapus Semua -->
+        <button id="btnHapusSemua">🗑️ Hapus Semua</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
